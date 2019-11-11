@@ -1,3 +1,13 @@
+<!-- vim-markdown-toc GFM -->
+
+* [Set up](#set-up)
+    * [Install `mosquitto` MQTT broker](#install-mosquitto-mqtt-broker)
+    * [Create Conda environment](#create-conda-environment)
+    * [Clone `dropbot-chip-qc` repo](#clone-dropbot-chip-qc-repo)
+* [Run test using Pyside2 UI](#run-test-using-pyside2-ui)
+
+<!-- vim-markdown-toc -->
+
 # Set up
 
 ## Install `mosquitto` MQTT broker
