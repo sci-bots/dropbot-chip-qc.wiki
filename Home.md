@@ -34,7 +34,7 @@ python -m dropbot_monitor.bin.systray
 ```
 3. In another shell, activate the Conda environment and change into the cloned `dropbot-chip-qc` directory, e.g.:
 ```sh
-conda activate dropbot-chip-qc-gui
+conda activate db-chip-qc
 dropbot-chip-qc-gui "%USERPROFILE%\Dropbox (Sci-Bots)\SCI-BOTS\manufacturing\chips\MicroDrop SVGs\sci-bots-90-pin-array-with_interdigitation.svg" "%USERPROFILE%\Dropbox (Sci-Bots)\chip-qc"
 ```
 
