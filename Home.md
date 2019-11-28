@@ -19,7 +19,7 @@
 ## Create Conda environment
 
 ```sh
-conda create -n db-chip-qc -c conda-forge -c sci-bots -c sci-bots/label/dropbot dropbot-chip-qc
+conda create -n db-chip-qc -c conda-forge -c sci-bots -c sci-bots/label/dropbot python=2.7 dropbot-chip-qc
 ```
 
 # Run test using Pyside2 UI
